@@ -1,4 +1,5 @@
 import Content from "./components/Content";
+import StudentList from "./components/Day-10";
 import StudentCard from "./components/Day4";
 import UseState from "./components/Day5";
 import Counter from "./components/Day55";
@@ -6,6 +7,7 @@ import LoginToggle from "./components/Day6";
 import ProfileCard from "./components/Day7";
 import ProfileCard3 from "./components/Day77";
 import InputExample from "./components/Day8";
+import RegistrationForm from "./components/Day9";
 import ProfileCard1 from "./components/Dayy7";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
@@ -61,6 +63,8 @@ function App() {
       <ProfileCard1 profiles={allProfiles} />
       <ProfileCard3 {...Profile1}/>
       <InputExample />
+      <RegistrationForm />
+      <StudentList />
     </div>
   );
 }
